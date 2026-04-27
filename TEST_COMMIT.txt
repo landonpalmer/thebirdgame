@@ -1,0 +1,2 @@
+This is a test commit made from Claude Code.
+Testing local git operations - no network required for commits!
